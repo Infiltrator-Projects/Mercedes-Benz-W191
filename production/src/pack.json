@@ -1,0 +1,161 @@
+{
+  "id": "900000191",
+  "repo": "Mercedes-Benz-W191",
+  "pack": "W191",
+  "series": 191,
+  "brand": "MB",
+  "mark": "W191",
+  "title": "Mercedes-Benz W191",
+  "note": "Mercedes-Benz W191 covers 2 configurations with in-game availability spanning 1952–1953. Individual variants retain their own years, power, speed, weight and capacity.",
+  "description": "Mercedes-Benz W191 covers 2 configurations with in-game availability spanning 1952–1953. Individual variants retain their own years, power, speed, weight and capacity.",
+  "tags": [
+    "2"
+  ],
+  "gears": 4,
+  "rpm": 20,
+  "cylinders": 4,
+  "vehicles": {
+    "w191_170ds": {
+      "name": "Mercedes-Benz 170 DS (W191)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.48359 0.84700 2.02150",
+        "$LIGHT_FORWARD -0.48359 0.84700 2.02150",
+        "$LIGHT_BACKWARD 0.53414 0.59000 -2.14250",
+        "$LIGHT_BACKWARD -0.53414 0.59000 -2.14250",
+        "$NAME_STR \"Mercedes-Benz 170 DS (W191)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 100",
+        "$MOVEMENT_POWER_KW 29",
+        "$MOVEMENT_EMPTY_WEIGHT 1.275",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1952 1953",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 100,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        20.0,
+        42.0,
+        70.0,
+        100.0
+      ],
+      "source": {
+        "main": "d321c9c1a52d9d5a0e42288f",
+        "lod1": "3112f3dd3f0ae88089ad6aad"
+      }
+    },
+    "w191_170sb": {
+      "name": "Mercedes-Benz 170 Sb (W191)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.48359 0.84700 2.02150",
+        "$LIGHT_FORWARD -0.48359 0.84700 2.02150",
+        "$LIGHT_BACKWARD 0.53414 0.59000 -2.14250",
+        "$LIGHT_BACKWARD -0.53414 0.59000 -2.14250",
+        "$NAME_STR \"Mercedes-Benz 170 Sb (W191)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 120",
+        "$MOVEMENT_POWER_KW 38",
+        "$MOVEMENT_EMPTY_WEIGHT 1.260",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1952 1953",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 120,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        24.0,
+        50.4,
+        84.0,
+        120.0
+      ],
+      "source": {
+        "main": "d321c9c1a52d9d5a0e42288f",
+        "lod1": "3112f3dd3f0ae88089ad6aad"
+      }
+    }
+  },
+  "paints": {
+    "0": {
+      "rgb": "284c48",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "1": {
+      "rgb": "e4dcc7",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "2": {
+      "rgb": "8c2527",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "3": {
+      "rgb": "314764",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "4": {
+      "rgb": "9d9d94",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "5": {
+      "rgb": "313236",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    }
+  }
+}
