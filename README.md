@@ -14,8 +14,8 @@ The companion 170 DS gave customers the larger S body with the economy of a 40 P
 
 ## Installation
 
-1. [Download 900000191.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W191/raw/refs/heads/main/production/900000191.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download 900000191.tar.xz](https://github.com/Infiltrator-Projects/Mercedes-Benz-W191/raw/refs/heads/main/production/900000191.tar.xz).
+2. Extract the archive into `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900000191/workshopconfig.ini`.
 
 ## Vehicles
